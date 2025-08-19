@@ -1,5 +1,8 @@
 ## Lookup Constructeur MAC (style macvendor)
 
+<img width="665" height="278" alt="image" src="https://github.com/user-attachments/assets/dcd26d8b-1ce9-45a2-9121-2712fca96afe" />
+
+
 ### Prérequis
 - Python 3.9+
 
